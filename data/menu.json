@@ -1,0 +1,52 @@
+{
+  "allData": [
+    {
+      "name": "Boilded Egg",
+      "price": 10,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.",
+      "image": "../src/assets/egg.png",
+      "type": "breakfast",
+      "id": "bf99"
+    },
+    {
+      "name": "RAMEN",
+      "price": 25,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.",
+      "image": "../src/assets/ramen.png",
+      "type": "lunch",
+      "id": "fa15"
+    },
+    {
+      "name": "GRILLED CHICKEN",
+      "price": 45,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.",
+      "image": "../src/assets/chicken.png",
+      "type": "dinner",
+      "id": "6058"
+    },
+    {
+      "name": "CAKE",
+      "price": 18,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.",
+      "image": "../src/assets/cake.png",
+      "type": "breakfast",
+      "id": "e14a"
+    },
+    {
+      "name": "BURGER",
+      "price": 23,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.",
+      "image": "../src/assets/burger.png",
+      "type": "lunch",
+      "id": "3e02"
+    },
+    {
+      "name": "PANCAKE",
+      "price": 25,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.",
+      "image": "../src/assets/pancake.png",
+      "type": "dinner",
+      "id": "aa3d"
+    }
+  ]
+}
